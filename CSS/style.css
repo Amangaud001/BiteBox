@@ -1,0 +1,39 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    padding: 10px 40px;
+}
+ul{
+    color: azure;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    
+}
+div h2{
+    color: aliceblue;
+}
+a{
+    color: aliceblue;
+    text-decoration: none;
+}
+nav li:last-child{
+    background-color: red;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+li a:hover{
+    color: red;
+}
+li:last-child a:hover {
+background-color: red;
+color: black;
+}
