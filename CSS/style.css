@@ -2,7 +2,7 @@
     margin: 0%;
     padding: 0%;
     box-sizing: border-box;
-    font-family: "Playfair Disylay", serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
      
 }
 nav{
@@ -228,4 +228,97 @@ header{
     position: sticky;
     top: 0;
     z-index: 1000;
+}
+table{
+    width: 70%;
+    margin: 40px auto;
+    justify-content: center;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.iteam{
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+.iteam img{
+    width: 70px;
+    height: 70px;
+}
+thead{
+    background-color: red;
+    margin: 10px 20px;
+}
+th,td{
+    padding: 10px 15px;
+    text-align: center;
+}
+table tr{
+    border-bottom: 1px solid black;
+}
+table tr:last-child{
+    font-weight: bold;
+}
+.Qyt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* Authentication  */
+.auth-container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background: linear-gradient(135deg,#000,#1c1c1c); */
+        background:
+radial-gradient(circle at top right,#ff6b0020,transparent 35%),
+linear-gradient(135deg,#0d0d0d,#1b1b1b,#2a1d12,#111111);
+}
+.auth-box{
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,.0,0,0.3);
+}
+.auth-box h2{
+    margin: 20px;
+    color: black;
+}
+.auth-box input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5pc;
+    outline: none;
+}
+.auth-box input:focus{
+    border-color: red;
+}
+.auth-box button{
+    width: 100%;
+    background-color: red;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    color: white;
+    cursor: pointer;
+}
+.auth-box button:hover{
+    background-color: darkred;
+}
+.auth-box p{
+    margin-top: 15px;
+    font-size: 14px;
+}
+.auth-box a{
+    color: red;
+    text-decoration: none;
 }

@@ -2,10 +2,27 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>BiteBox</title>
+    <script src="https://kit.fontawesome.com/5b268992d3.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="icon" href="Image/favicon.ico">
 </head>
 <body>
-    Login page
+    <!-- Start Authentication Section -->
+    <section class="auth-container">
+        <div class="auth-box">
+            <h2>Login to Bite<span>Box</span></h2>
+            <form>
+                <input type="email" placeholder="Enter Email" name="email" >
+                <input type="password" placeholder="Enter Password" name="password">
+                <button type="submit">Login</button>
+            </form>
+            <p><a href="signup.html"> Forgot Password</a></p>
+            <p>Don't have an account<a href="signup.html"> signup</a></p>
+        </div>
+    </section>
+    <!-- End Authentication Section -->
 </body>
 </html>
