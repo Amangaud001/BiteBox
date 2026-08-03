@@ -15,14 +15,16 @@
         <div class="auth-box">
             <h2>Login to Bite<span>Box</span></h2>
             <form>
-                <input type="email" placeholder="Enter Email" name="email" >
-                <input type="password" placeholder="Enter Password" name="password">
-                <button type="submit">Login</button>
+                <input type="email" placeholder="Enter Email" id="email" name="email" >
+                <input type="password" placeholder="Enter Password" id="password" name="password">
+                <button type="button" onclick="login()">Login</button>
             </form>
+            <p id="error" style="color: red;"></p>
             <p><a href="signup.html"> Forgot Password</a></p>
             <p>Don't have an account<a href="signup.html"> signup</a></p>
         </div>
     </section>
     <!-- End Authentication Section -->
+     <script src="JS/scripts.js"></script>
 </body>
 </html>
