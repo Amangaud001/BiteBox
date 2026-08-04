@@ -16,7 +16,19 @@
             <h2>Login to Bite<span>Box</span></h2>
             <form>
                 <input type="email" placeholder="Enter Email" id="email" name="email" >
+                <div style="position: relative;">
                 <input type="password" placeholder="Enter Password" id="password" name="password">
+                <span onclick="togglePassword()"
+                style="position: absolute;
+                right:10px;
+                top:50%;
+                transform:translateY(-50%);
+                cursor:pointer;"
+                >
+                <i class="fa-solid fa-eye" id="icon" style="color: red;"></i>
+                </span>
+                </div>
+
                 <button type="button" onclick="login()">Login</button>
             </form>
             <p id="error" style="color: red;"></p>
