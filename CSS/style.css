@@ -59,7 +59,7 @@ li a:hover{
     color: red;
 }
 li:last-child a:hover {
-background-color: red;
+/* background-color: red; */
 color: black;
 }
 .hero{
@@ -453,3 +453,59 @@ linear-gradient(135deg,#0d0d0d,#1b1b1b,#2a1d12,#111111);
 .red {border-top: 5px solid red;}
 .yellow {border-top: 5px solid yellow;}
 .green {border-top: 5px solid green;}
+
+/* Footer Section */
+
+footer ul{
+    display: block;
+    list-style: none;
+    padding: 0;
+}
+
+footer{
+    background-color: #111;
+    color: white;
+    padding: 40px;
+}
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+.footer-box h2,
+.footer-box h3{
+    color: white;
+    margin-bottom: 15px;
+}
+.footer-box span{
+    color: red;
+}
+footer a{
+    color: #ccc;
+    text-decoration: none;
+}
+footer a:hover{
+    color: red;
+}
+
+.footer-bottom{
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 10px;
+    border-top: 1px solid #333;
+    font-size: 14px;
+}
+
+.social-icon a{
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 20px;
+    color: #ccc;
+    background: #222;
+    padding: 10px;
+    border-radius: 50%;
+}
+.social-icon a:hover{
+    background-color: red;
+    color: white;
+}

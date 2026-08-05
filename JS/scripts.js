@@ -30,8 +30,12 @@ function login()
 function togglePassword()
 {
     const password = document.getElementById("password");
+    const password1 = document.getElementById("password1");
+    const password1 = document.getElementById("password2");
     
     const icon = document.getElementById("icon");
+    const icon1 = document.getElementById("icon1");
+    const icon2 = document.getElementById("icon2");
 
     if(password.type === "password"){
         password.type = "text"
