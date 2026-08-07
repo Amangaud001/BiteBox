@@ -509,3 +509,126 @@ footer a:hover{
     background-color: red;
     color: white;
 }
+
+/* Button Hidden in Desktop */
+.menu-btn{
+    display: none;
+    font-size: 22px;
+    background: white;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+@media (max-width: 768px){
+    /* HEADER */
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: black;
+    }
+
+    /* NAV */
+    nav {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    /* LOGO CENTER */
+    nav img{
+        width: 140px;
+    }
+
+    /* MENU */
+    nav ul{
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        gap: 12px;
+    }
+
+    nav ul li{
+        width: 100%;
+        align-items: center;
+    }
+
+    nav ul li a{
+        display: block;
+        width: 100%;
+        padding: 10px;
+        border-bottom: 1px solid #333;
+    }
+
+
+    /* LOGIN BUTTON */
+    nav li:last-child a{
+        width: 90%;
+        text-align: center;
+        padding: 20px;
+    }
+
+    /* HERO */
+
+    .hero{
+        height: 70vh;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero h1{
+        font-size: 22px;
+    }
+    .hero p{
+        font-family: 15px;
+    }
+
+
+    /* VIDEO SECTION */
+
+    .video-section{
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    /* ABOUT */
+
+    .about{
+        padding: 30px 15px;
+    }
+
+    /* MENU GRID */
+    .menu-container{
+        grid-template-columns: 1fr;
+    }
+
+    /* DEALS */
+    .deals-container{
+        grid-template-columns: 1fr;
+    }
+
+    /* COMBO */
+    .combo-container{
+        grid-template-columns: 1fr;
+    }
+
+    /* CATEGORY ICONS (IMPORTANT FIX) */
+    .category-icons{
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding: 15px;
+    }
+
+    .icon-box{
+        min-width: 80px;
+    }
+
+    /* FOOTER */
+    .footer-container{
+        grid-template-columns: 1fr;
+        align-items: center;
+    }
+}
