@@ -529,6 +529,18 @@ footer a:hover{
         background: black;
     }
 
+    .menu-btn{
+    display: block;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 22px;
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
     /* NAV */
     nav {
         flex-direction: column;
@@ -543,12 +555,33 @@ footer a:hover{
     }
 
     /* MENU */
-    nav ul{
+    /* nav ul{
         flex-direction: column;
         width: 100%;
         align-items: center;
         gap: 12px;
+    } */
+     nav ul {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        gap: 12px;
+        
+        /* Animation settings */
+        overflow: hidden;
+        max-height: 0;
+        opacity: 0;
+        transform: translateY(-10px);
+        transition: max-height 0.4s ease-out, opacity 0.3s ease, transform 0.3s ease;
     }
+
+      nav ul.show {
+        max-height: 400px; /* Adjust this number to fit your total link height */
+        opacity: 1;
+        transform: translateY(0);
+    }
+
 
     nav ul li{
         width: 100%;

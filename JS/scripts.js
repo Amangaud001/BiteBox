@@ -30,12 +30,12 @@ function login()
 function togglePassword()
 {
     const password = document.getElementById("password");
-    const password1 = document.getElementById("password1");
-    const password1 = document.getElementById("password2");
+    // const password1 = document.getElementById("password1");
+    // const password1 = document.getElementById("password2");
     
     const icon = document.getElementById("icon");
-    const icon1 = document.getElementById("icon1");
-    const icon2 = document.getElementById("icon2");
+    // const icon1 = document.getElementById("icon1");
+    // const icon2 = document.getElementById("icon2");
 
     if(password.type === "password"){
         password.type = "text"
@@ -49,17 +49,32 @@ function togglePassword()
     }
 }
 
+// function toggleMenu(){
+//     let menu = document.getElementById("newMenu");
+//     let icon = document.getElementById("menuIcon"); // Fixed capitalization 'Icon' to 'icon'
+    
+//     menu.classList.toggle("show");
+    
+//     if(menu.classList.contains("show")){
+//         icon.classList.remove("fa-bars"); // Fixed 'icon' typo
+//         icon.classList.add("fa-xmark");   // Fixed 'icon' typo
+//     } else {
+//         icon.classList.remove("fa-xmark"); // Fixed 'icon' typo
+//         icon.classList.add("fa-bars");     // Fixed 'icon' typo
+//     }
+// }
+
 function toggleMenu(){
     let menu = document.getElementById("newMenu");
-    let Icon = document.getElementById("menuIcon");
-
+    let icon = document.getElementById("menuIcon");
+    
     menu.classList.toggle("show");
-
+    
     if(menu.classList.contains("show")){
         icon.classList.remove("fa-bars");
         icon.classList.add("fa-xmark");
-    }else{
+    } else {
         icon.classList.remove("fa-xmark");
-        icon.classList.add("fa-bars")
+        icon.classList.add("fa-bars");
     }
 }
