@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BiteBox</title>
+    <title>Your Cart | BiteBox</title>
     <script src="https://kit.fontawesome.com/5b268992d3.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="CSS/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,8 +19,12 @@
              <a href="index.html"><img src="FinalLogo.png" alt="Logo" width="180"></a>
              </div>
              
+             <button class="menu-btn" type="button" onclick="toggleMenu()" aria-label="Toggle navigation">
+                <i id="menuIcon" class="fa-solid fa-bars"></i>
+             </button>
+
              <!-- Menu iteams -->
-              <ul style="list-style: none;">
+              <ul id="newMenu" style="list-style: none;">
                 <li><a href="Home.html"><i class="fa-solid fa-house"></i>Home</a></li>
                 <li><a href="Menu.html"><i class="fa-solid fa-bars"></i>Menu</a></li>
                 <li><a href="BiteDeals.html"><i class="fa-solid fa-handshake"></i>Bite Deals</a></li>
@@ -30,45 +34,145 @@
         
     </nav>
    </header>
-   <section class="cart">
-    <table>
-        <thead>
-            <th>Item</th>
-            <th>Price</th>
-            <th>Qty</th>
-            <th>Total</th>
-            <th>Remove</th>
-        </thead>
-        <tbody>
-            <tr>
-                <td class="iteam">
-                    <img src="Burger.jpeg" alt="">
-                        <div>
-                            <h4>Non-Veg Burger</h4>
-                            <p>Delicious Cheesy Burger</p>
-                        </div>
-                </td>
-                <td>₹199</td>
-                <td class="Qty">
-                    <button>-</button>
-                    <span>1</span>
-                    <button>+</button>
-                </td>
-                <td>₹199</td>
-                <td>
-                    <button>Remove</button>
-                </td>
-            </tr>
-            <tr>
-                <td colspan="3">Grand Total</td>
-                <td>₹199</td>
-                <td>
-                    <button>Proceed</button>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-   </section>
+   <main class="cart-page" data-cart>
+    <section class="cart-hero">
+        <div>
+            <span class="cart-eyebrow">Fresh picks, almost yours</span>
+            <h1>Your Cart</h1>
+            <p>Review your meal, adjust quantities, and checkout when you are ready.</p>
+        </div>
+        <div class="cart-count">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span><strong data-item-count>3</strong> items</span>
+        </div>
+    </section>
+
+    <section class="cart-layout">
+        <div class="cart-card">
+            <div class="cart-card-heading">
+                <div>
+                    <h2>Your order</h2>
+                    <p>Made fresh after you place the order.</p>
+                </div>
+                <a href="Menu.html">Add more items</a>
+            </div>
+
+            <div class="cart-table-wrap" data-cart-table>
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Total</th>
+                            <th><span class="sr-only">Remove item</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-cart-item data-price="199">
+                            <td class="cart-product">
+                                <img src="Burger.jpeg" alt="Non-veg burger">
+                                <div>
+                                    <h3>Non-Veg Burger</h3>
+                                    <p>Juicy patty, cheese, and signature sauce</p>
+                                </div>
+                            </td>
+                            <td class="item-price">₹199</td>
+                            <td>
+                                <div class="quantity-control" aria-label="Non-Veg Burger quantity">
+                                    <button type="button" data-action="decrease" aria-label="Decrease quantity">−</button>
+                                    <span data-quantity>1</span>
+                                    <button type="button" data-action="increase" aria-label="Increase quantity">+</button>
+                                </div>
+                            </td>
+                            <td class="line-total">₹199</td>
+                            <td>
+                                <button class="remove-item" type="button" data-action="remove" aria-label="Remove Non-Veg Burger">
+                                    <i class="fa-solid fa-trash-can"></i>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr data-cart-item data-price="249">
+                            <td class="cart-product">
+                                <img src="Image/panner pizza.png" alt="Paneer pizza">
+                                <div>
+                                    <h3>Paneer Pizza</h3>
+                                    <p>Loaded with paneer, peppers, and cheese</p>
+                                </div>
+                            </td>
+                            <td class="item-price">₹249</td>
+                            <td>
+                                <div class="quantity-control" aria-label="Paneer Pizza quantity">
+                                    <button type="button" data-action="decrease" aria-label="Decrease quantity">−</button>
+                                    <span data-quantity>1</span>
+                                    <button type="button" data-action="increase" aria-label="Increase quantity">+</button>
+                                </div>
+                            </td>
+                            <td class="line-total">₹249</td>
+                            <td>
+                                <button class="remove-item" type="button" data-action="remove" aria-label="Remove Paneer Pizza">
+                                    <i class="fa-solid fa-trash-can"></i>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr data-cart-item data-price="299">
+                            <td class="cart-product">
+                                <img src="Image/white sauce pasta.png" alt="White sauce pasta">
+                                <div>
+                                    <h3>White Sauce Pasta</h3>
+                                    <p>Creamy pasta with herbs and vegetables</p>
+                                </div>
+                            </td>
+                            <td class="item-price">₹299</td>
+                            <td>
+                                <div class="quantity-control" aria-label="White Sauce Pasta quantity">
+                                    <button type="button" data-action="decrease" aria-label="Decrease quantity">−</button>
+                                    <span data-quantity>1</span>
+                                    <button type="button" data-action="increase" aria-label="Increase quantity">+</button>
+                                </div>
+                            </td>
+                            <td class="line-total">₹299</td>
+                            <td>
+                                <button class="remove-item" type="button" data-action="remove" aria-label="Remove White Sauce Pasta">
+                                    <i class="fa-solid fa-trash-can"></i>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="empty-cart" data-empty-cart hidden>
+                <i class="fa-solid fa-basket-shopping"></i>
+                <h2>Your cart is empty</h2>
+                <p>Explore the menu and add something delicious.</p>
+                <a href="Menu.html">Browse menu</a>
+            </div>
+        </div>
+
+        <aside class="order-summary">
+            <h2>Order summary</h2>
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <strong data-subtotal>₹747</strong>
+            </div>
+            <div class="summary-row">
+                <span>Delivery</span>
+                <strong data-delivery>Free</strong>
+            </div>
+            <p class="delivery-note" data-delivery-note>You unlocked free delivery.</p>
+            <div class="summary-row summary-total">
+                <span>Total</span>
+                <strong data-grand-total>₹747</strong>
+            </div>
+            <button class="checkout-button" type="button" data-checkout>
+                Proceed to checkout
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <p class="secure-checkout"><i class="fa-solid fa-shield-halved"></i> Secure checkout</p>
+        </aside>
+    </section>
+   </main>
    <script src="JS/scripts.js"></script>
 </body>
 </html>
