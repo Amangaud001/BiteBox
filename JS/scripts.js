@@ -121,7 +121,7 @@ if(cart){
 
         itemCount.textContent = quantityTotal;
         subtotalAmount.textContent = currency.format(subtotal);
-        deliveryAmount.textContent = delivery === 0 ? "Free" : currency.format(delivery);
+        deliveryAmount.textContent = isEmpty ? "—" : delivery === 0 ? "Free" : currency.format(delivery);
         grandTotal.textContent = currency.format(subtotal + delivery);
         cartTable.hidden = isEmpty;
         emptyCart.hidden = !isEmpty;
