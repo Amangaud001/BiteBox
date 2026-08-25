@@ -1,71 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>BiteBox</title>
     <script src="https://kit.fontawesome.com/5b268992d3.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="CSS/style1.css">
+    <link rel="stylesheet" href="CSS/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="icon" href="Image/favicon.ico">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
-   <header>
-    <nav>
-        <div>
-            <!-- Logo -->
-             <a href="index.html"><img src="FinalLogo.png" alt="Logo" width="180"></a>
-             </div>
-             
-             <!-- Menu iteams -->
-              <ul style="list-style: none;">
+    <header>
+        <nav>
+            <div>
+                <!-- Logo -->
+                <a href="index.html"><img src="FinalLogo.png" alt="Logo" width="180"></a>
+            </div>
+
+            <button class="menu-btn" onclick="toggleMenu()">
+                <i id="menuIcon" class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Menu iteams -->
+            <ul id="newMenu" style="list-style: none;">
                 <li><a href="Home.html"><i class="fa-solid fa-house"></i>Home</a></li>
                 <li><a href="Menu.html"><i class="fa-solid fa-bars"></i>Menu</a></li>
                 <li><a href="BiteDeals.html"><i class="fa-solid fa-handshake"></i>Bite Deals</a></li>
                 <li><a href="Cart.html"><i class="fa-solid fa-cart-plus"></i>Cart</a></li>
                 <li><a href="Login.html"><i class="fa-solid fa-right-to-bracket"></i>Login</a></li>
-              </ul>
-        
-    </nav>
-   </header>
-   <section class="hero">
-    <video class="hero-video" 
-    autoplay
-    muted
-    loop
-    playsinline
-    preload="auto">
-    <source src="BackgroundVideo.mp4" type="video/mp4">
-</video>
-<div class="hero-content">
-    <h2>Delicious Food Delivered Fast</h2>
-    <p>order your favorite food anytime, anywhere</p>
-    <button >Order Now</button>
-</div>
-   </section>
-   <section class="video-section">
-    <div class="video-text">
-        <h2>Our Food Story</h2>
-        <p>Experience the taste of delicious meal crafted with love. From Burgers to Pizzas, We deiver happiness at your doorstep.</p>
-    </div>
-    <video class="video-box"
-    autoplay
-    muted
-    controls
-    loop
-    playsinline
-    preload="auto">
-    <source src="Video/videoOfBurger.mp4" type="video/mp4">
-</video>
-   </section>
-   <section class="about">
-    <h2> 
-        Who Are We
-    </h2>
-    <p>We are passionate food lovers dedicated to bringing you the best dining experience.Our mission is to serve fresh, high-quality meals made with love and delivered with care.From quick bites to full meals, we ensure every order brings satisfaction and joy.</p>
-   </section>
-   <script src="JS/scripts.js"></script>
+            </ul>
+
+        </nav>
+    </header>
+    <section class="hero">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto">
+
+            <source src="BackgroundVideo.mp4" type="video/mp4">
+
+        </video>
+        <div class="hero-content">
+            <h1>Delicious Food Delivered Fast</h1>
+            <p>Order your favorite meals anytime, anywhere</p>
+            <button>Order Now</button>
+        </div>
+    </section>
+    <section class="video-section">
+        <div class="video-text">
+            <h2>Our Food Story</h2>
+            <p>Experience the taste of delicious meal crafted with love. From Burgers to Pizzas, We deiver happiness at
+                your doorstep.</p>
+        </div>
+        <div class="video-box">
+            <video autoplay muted loop playsinline controls>
+                <source src="Video/videoOfBurger.mp4" type="video/mp4">
+            </video>
+        </div>
+        <!-- <div class="overlay"></div> -->
+    </section>
+    <section class="about">
+        <h2>
+            Who Are We
+        </h2>
+        <p>We are passionate food lovers dedicated to bringing you the best dining experience.Our mission is to serve
+            fresh, high-quality meals made with love and delivered with care.From quick bites to full meals, we ensure
+            every order brings satisfaction and joy.</p>
+
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h2>Bite<span>Box</span></h2>
+                <p>Delicious food delivered to your doorsteps, fresh, fast and tasty!</p>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Menu.html">Menu</a></li>
+                    <li><a href="BiteDeals.html">BiteDeals</a></li>
+                    <li><a href="Cart.html">Cart</a></li>
+                    <li><a href=""></a></li>
+                </ul>
+            </div>
+            <div class="footer-box">
+                <h3>Contacts</h3>
+                <p>Email : amangaud001@gmail.com</p>
+                <p>Phone : +91 9930474337</p>
+            </div>
+            <div class="footer-box">
+                <h3>Follow Us</h3>
+                <div class="social-icon">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <!-- Copyright Section  -->
+        <div class="footer-bottom">
+            <p>© 2026 BiteBox | All Rights Reserved</p>
+        </div>
+
+    </footer>
+
+    <script src="JS/scripts.js"></script>
 </body>
+
 </html>

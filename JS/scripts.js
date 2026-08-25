@@ -49,20 +49,7 @@ function togglePassword()
     }
 }
 
-// function toggleMenu(){
-//     let menu = document.getElementById("newMenu");
-//     let icon = document.getElementById("menuIcon"); // Fixed capitalization 'Icon' to 'icon'
-    
-//     menu.classList.toggle("show");
-    
-//     if(menu.classList.contains("show")){
-//         icon.classList.remove("fa-bars"); // Fixed 'icon' typo
-//         icon.classList.add("fa-xmark");   // Fixed 'icon' typo
-//     } else {
-//         icon.classList.remove("fa-xmark"); // Fixed 'icon' typo
-//         icon.classList.add("fa-bars");     // Fixed 'icon' typo
-//     }
-// }
+
 
 function toggleMenu(){
     let menu = document.getElementById("newMenu");

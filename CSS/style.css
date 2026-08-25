@@ -600,7 +600,9 @@ footer a:hover{
     nav li:last-child a{
         width: 90%;
         text-align: center;
-        padding: 20px;
+        padding: 10px;
+        margin-bottom: 10px;
+        border-bottom: none;
     }
 
     /* HERO */
